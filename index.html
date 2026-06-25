@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>SoulSync | Home</title>
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <!-- ================= HEADER ================= -->
+
+  <header class="site-header">
+
+    <h2 class="logo">SoulSync</h2>
+
+    <nav>
+      <ul class="nav-list">
+
+        <li><a href="index.html">Home</a></li>
+
+        <li><a href="about.html">About Us</a></li>
+
+        <li><a href="selfcare.html">Self-Care</a></li>
+
+        <li><a href="ai.html">AI Mood Tracker</a></li>
+
+        <li><a href="resources.html">Resources</a></li>
+
+        <li><a href="contact.html">Get Help</a></li>
+
+      </ul>
+    </nav>
+
+    <a href="#" class="cta-btn">Join Community</a>
+
+  </header>
+
+  <!-- ================= HERO SECTION ================= -->
+
+  <section class="hero">
+
+    <!-- VIDEO -->
+    <video class="hero-video" autoplay muted loop playsinline>
+      <source src="nature.mp4" type="video/mp4">
+    </video>
+
+    <!-- OVERLAY -->
+    <div class="hero-overlay"></div>
+
+    <!-- CONTENT -->
+    <div class="hero-content">
+
+      <h1>SoulSync</h1>
+
+      <p>Your Journey to Peace Starts Here.</p>
+
+      <a href="about.html" class="btn">Get Started</a>
+
+    </div>
+
+  </section>
+
+  <!-- ================= INTRO ================= -->
+
+  <section class="intro hidden">
+
+    <h2>Welcome to SoulSync</h2>
+
+    <p>
+      SoulSync is your AI-powered mental wellness companion designed to help
+      you relax, heal, and grow emotionally. Discover self-care routines,
+      mental health guidance, mood tracking, and supportive resources
+      in one peaceful digital space.
+    </p>
+
+  </section>
+
+  <!-- ================= FEATURES ================= -->
+
+  <section class="features">
+
+    <div class="card hidden">
+
+      <h3>Mental Health</h3>
+
+      <p>
+        Understand your emotions and improve your well-being with
+        calming guidance and emotional support.
+      </p>
+
+    </div>
+
+    <div class="card hidden">
+
+      <h3>Self Care</h3>
+
+      <p>
+        Build healthy daily habits, mindfulness routines,
+        and peaceful lifestyle practices.
+      </p>
+
+    </div>
+
+    <div class="card hidden">
+
+      <h3>AI Assistant</h3>
+
+      <p>
+        Track your mood and receive AI-powered emotional wellness support
+        anytime you need.
+      </p>
+
+    </div>
+
+  </section>
+
+  <!-- ================= DAILY QUOTE ================= -->
+
+  <section class="quote-section hidden">
+
+    <div class="quote-box">
+
+      <h2>Daily Inspiration</h2>
+
+      <p class="quote" id="dailyQuote">
+        "Healing takes time, and asking for help is a courageous step."
+      </p>
+
+    </div>
+
+  </section>
+
+  <!-- ================= TESTIMONIALS ================= -->
+
+  <section class="testimonials">
+
+    <h2 class="hidden">What People Say</h2>
+
+    <div class="testimonial-container">
+
+      <div class="testimonial hidden">
+
+        <p>
+          "SoulSync helped me manage stress and build healthier routines.
+          The calming design itself feels peaceful."
+        </p>
+
+        <h4>— Sarah</h4>
+
+      </div>
+
+      <div class="testimonial hidden">
+
+        <p>
+          "The AI mood tracker makes me feel heard and understood.
+          It’s like having emotional support anytime."
+        </p>
+
+        <h4>— Ahmed</h4>
+
+      </div>
+
+      <div class="testimonial hidden">
+
+        <p>
+          "Beautiful design, calming atmosphere, and truly helpful
+          self-care guidance."
+        </p>
+
+        <h4>— Emily</h4>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- ================= FOOTER ================= -->
+
+  <footer class="footer">
+
+    <p>© 2026 SoulSync | All Rights Reserved</p>
+
+  </footer>
+
+  <!-- ================= JAVASCRIPT ================= -->
+
+  <script>
+
+    /* ================= SCROLL ANIMATION ================= */
+
+    const hiddenElements = document.querySelectorAll('.hidden');
+
+    function showElements() {
+
+      const triggerBottom = window.innerHeight * 0.85;
+
+      hiddenElements.forEach(el => {
+
+        const top = el.getBoundingClientRect().top;
+
+        if (top < triggerBottom) {
+          el.classList.add('show');
+        }
+        else {
+          el.classList.remove('show');
+        }
+
+      });
+    }
+
+    window.addEventListener('scroll', showElements);
+
+    showElements();
+
+    /* ================= DAILY QUOTES ================= */
+
+    const quotes = [
+
+      "Your mental health matters just as much as your physical health.",
+
+      "Peace begins when you allow yourself to slow down.",
+
+      "Small steps every day lead to big emotional growth.",
+
+      "Healing is not linear, and that is perfectly okay.",
+
+      "You deserve kindness, especially from yourself."
+
+    ];
+
+    const quoteElement = document.getElementById('dailyQuote');
+
+    const randomQuote = quotes[Math.floor(Math.random() * quotes.length)];
+
+    quoteElement.innerText = `"${randomQuote}"`;
+
+  </script>
+
+</body>
+
+</html>
